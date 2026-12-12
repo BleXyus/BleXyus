@@ -14,7 +14,7 @@
   <img src="./atelier/languages.7af8733d.svg" width="49%" alt="Top languages"/>
 </p>
 
-<p align="center"><img src="./atelier/activity.20f210a1.svg" width="100%" alt="Contribution activity"/></p>
+<p align="center"><img src="./atelier/activity.71573e0b.svg" width="100%" alt="Contribution activity"/></p>
 
 <p align="center">
   <a href="https://github.com/BleXyus/BleXyus"><img src="./atelier/repo-1.f26cd253.svg" width="49%" alt="BleXyus"/></a>
@@ -22,6 +22,6 @@
 
 <p align="center"><img src="./atelier/stack.aced1526.svg" width="100%" alt="Tech stack"/></p>
 
-<p align="center"><img src="./atelier/footer.f2bb582d.svg" width="100%" alt="Footer"/></p>
+<p align="center"><img src="./atelier/footer.c9ce7a14.svg" width="100%" alt="Footer"/></p>
 
 <!-- readme-atelier:end -->
